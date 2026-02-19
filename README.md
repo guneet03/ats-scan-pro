@@ -131,12 +131,6 @@ http://localhost:5173
 * 🧪 Consistent scoring model
 * 🎨 UI polish
 
----
-
-## 👩‍💻 Author
-
-**Guneet Kaur**
-3rd Year CSE Student
 
 ---
 
